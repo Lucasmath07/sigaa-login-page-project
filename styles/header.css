@@ -1,0 +1,59 @@
+.header-container{
+    display: grid;
+    grid-template-rows: 7px 58px;
+    width: 100%;
+}
+.upper-header{
+    background-color: #0095db;
+}
+.main-header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    box-shadow: 0 1px 0.5px rgba(0, 0, 0, 0.1);
+}
+.left-container{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    align-content: center;
+}
+.logo-container{
+    display: flex;
+    margin-left: 35px;
+    margin-top: 5px;
+    height: 22px;
+    border-right: 1px solid rgba(0, 0, 0, 0.1); 
+    width: 98px;
+    height: 40px;
+    align-items: center;
+    justify-content: start;
+}
+.logo{
+    height: 22px;
+}
+.titulo-logo{
+    font-size: 13px;
+    color: gray;
+    font-weight: 600;
+    font-family: arial;
+}
+.tema-button{
+    padding-top: 9px;
+    padding-bottom: 6px;
+    padding-left: 9px;
+    padding-right: 9px;
+    border-radius: 60px;
+    margin-right: 40px;
+    border: none;
+}
+.tema-button:hover{
+    box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+.tema{
+    width: 18px;
+    border-radius: 20px;
+}
