@@ -10,3 +10,8 @@ p{
 button{
     font-family: Open Sans;
 }
+
+a{
+    text-decoration: none;
+    cursor: pointer;
+}

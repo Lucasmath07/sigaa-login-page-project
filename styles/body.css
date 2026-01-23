@@ -90,6 +90,7 @@
     padding-bottom: 6px;
     padding-right: 15px;
     padding-left: 15px;
+    cursor: pointer;
 }
 ::placeholder{
     font-style: italic;

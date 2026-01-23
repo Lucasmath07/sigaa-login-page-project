@@ -23,7 +23,16 @@
                     </div>
                     <p class="titulo-logo">UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE</p>
                 </div>
-                <button class="tema-button"><img class="tema" src="imgs/Gemini_Generated_Image_idqf3uidqf3uidqf.png" alt=""></button>
+                <button class="tema-button" onclick="showOptions()">
+                    <img class="tema" src="imgs/Gemini_Generated_Image_idqf3uidqf3uidqf.png" alt="">
+                </button>
+            </div>
+            <div class="theme-options">
+                <button class="theme-colors-default">/</button>
+                <button class="theme-colors1">A</button>
+                <button class="theme-colors2">A</button>
+                <button class="theme-colors3">A</button>
+                <button class="theme-colors4" onclick="op4()">A</button>
             </div>
         </div>
         <div class="body-container">
@@ -45,13 +54,13 @@
                         <label class="user-name-tag" for="user-name">Senha:</label>
                         <input class="input-info" type="password" id="user-name" placeholder="Digite sua senha">
                     </div>
-                    <button class="submit-button" type="submit">Entrar</button>
+                    <button class="submit-button" type="submit" onclick="alert('Formulario submetido');">Entrar</button>
                 </form>
                 <div class="form-footer">
-                    <div class="links">Esqueceu seu usuário?</div>
-                    <div class="links">Esqueceu sua senha?</div>
-                    <div class="links">Cadastre-se</div>
-                    <div class="links">Familiares (cadastro)</div>
+                    <a class="links" href="https://caus.ufrn.br/home/usuario/recuperar-login">Esqueceu seu usuário?</a>
+                    <a class="links" href="https://caus.ufrn.br/home/usuario/recuperar-senha">Esqueceu sua senha?</a>
+                    <a class="links" href="https://caus.ufrn.br/home/auto-cadastro/discente/cadastrar">Cadastre-se</a>
+                    <a class="links" href="https://caus.ufrn.br/home/auto-cadastro/familiar/cadastrar">Familiares (cadastro)</a>
                 </div>
                 
 
@@ -61,6 +70,6 @@
 
         </div>
     </div>
-    
+    <script src="script.js"></script>
 </body>
 </html>
