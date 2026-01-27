@@ -111,4 +111,8 @@
     font-size: 13px;
     margin-bottom: 15px;
     color: rgb(3, 94, 151);
+    transition: color 0.2s;
+}
+.links:hover{
+    color: rgb(3, 29, 45);
 }
