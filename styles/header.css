@@ -111,3 +111,12 @@
     font-weight: 800;
     cursor: pointer;
 }
+
+@media (max-width:590px){
+    .titulo-logo{
+        display: none;
+    }
+    .logo-container{
+        border: none;
+    }
+}
